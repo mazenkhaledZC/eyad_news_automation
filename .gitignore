@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Telegram session files
+*.session
+*.session-journal
+
+# Node modules
+node_modules/
+dist/
+build/
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data files (if you want to exclude them)
+# scraped_articles.json
+# article_data.json
+
+# Logs
+*.log
